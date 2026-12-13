@@ -1,5 +1,7 @@
 # MushroomAI | FEE308 Data Mining
 
+[Watch the final presentation on YouTube](https://youtu.be/Bmgsss-OUkY) (4:55, English)
+
 ## Research question
 Can observable physical and environmental features predict the edible or poisonous/unknown label in a simulated mushroom dataset?
 
@@ -29,4 +31,3 @@ Local Python (if authorized on the machine): from the project directory, run `py
 - Numbered notebook: recorded code and outputs (cleaned duplicate and empty cells, removed Colab export helpers).
 - `main.py`: standalone analysis script; `requirements.txt`: recorded package versions where available.
 - `results/`: original exported figures, CSV tables and environment details.
-- Final report PDF and presentation MP4: to be added after completing the video and confirming the submission details. Both repository and YouTube links belong on the report cover.
